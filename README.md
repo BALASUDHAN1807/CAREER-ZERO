@@ -100,7 +100,7 @@ python -m pygbag --build build/web-src
 ```
 
 GitHub Actions does both automatically. Every push to `main` runs the tests and redeploys the web build to
-GitHub Pages, and pushing a tag like `v3.1.0` builds the Windows, macOS and Linux apps and attaches them to a release.
+GitHub Pages, and publishing a release on GitHub builds the Windows, macOS and Linux apps and attaches them to it.
 
 ## Controls
 

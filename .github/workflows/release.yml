@@ -1,8 +1,10 @@
 name: Release desktop builds
 
+# Runs when you publish a release on GitHub (Releases > Draft a new release > Publish).
+# The built apps are attached to that release. "Run workflow" builds them as downloadable artifacts only.
 on:
-  push:
-    tags: ["v*"]
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -63,5 +65,5 @@ jobs:
           merge-multiple: true
       - uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ github.ref_name }}
           files: assets/*
-          generate_release_notes: true
