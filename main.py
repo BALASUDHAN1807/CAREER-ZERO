@@ -1,5 +1,6 @@
-"""Run the game: python main.py"""
-from career_zero.app import main
+"""Run the game: python main.py  (also the entry point for the pygbag web build)"""
+import asyncio
 
-if __name__ == "__main__":
-    main()
+from career_zero.app import main_async
+
+asyncio.run(main_async())

@@ -1,4 +1,5 @@
 """Main loop, scene switching and global overlays."""
+import asyncio
 import sys
 
 import pygame
@@ -15,7 +16,7 @@ class App:
     def __init__(self, db_path=None, headless=False):
         pygame.init()
         pygame.display.set_caption("CAREER//ZERO")
-        flags = pygame.SCALED | pygame.RESIZABLE if not headless else 0
+        flags = pygame.SCALED | pygame.RESIZABLE if not (headless or config.WEB) else 0
         self.screen = pygame.display.set_mode((config.WIDTH, config.HEIGHT), flags)
         self.clock = pygame.time.Clock()
         self.audio = Audio(config.SOUND and not headless)
@@ -94,16 +95,23 @@ class App:
             self.screen.blit(img, r)
             y += r.h + 14
 
-    def run(self):
+    async def run(self):
+        # async so the same loop works on desktop and in the browser (pygbag needs a yield every frame)
         while self.running:
             dt = min(self.clock.tick(config.FPS) / 1000.0, 0.05)
             self.step(dt, pygame.event.get())
             self.render()
             pygame.display.flip()
+            await asyncio.sleep(0)
         self.db.close()
-        pygame.quit()
+        if not config.WEB:
+            pygame.quit()
+
+
+async def main_async():
+    await App().run()
 
 
 def main():
-    App().run()
+    asyncio.run(main_async())
     sys.exit(0)

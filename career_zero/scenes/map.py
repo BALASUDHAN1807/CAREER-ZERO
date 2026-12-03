@@ -100,7 +100,9 @@ class MapScene(Scene):
 
     def sync(self):
         n = self.engine.sync_all()
-        if not config.ONLINE:
+        if config.WEB:
+            self.app.toast("Live API questions are in the desktop version. The web build uses the built-in bank.", T.YELLOW)
+        elif not config.ONLINE:
             self.app.toast("Offline mode is on (CAREER_ZERO_OFFLINE=1)", T.YELLOW)
         elif n:
             self.app.toast(f"Syncing {n} skill pools from live sources...", T.PURPLE)

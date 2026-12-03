@@ -24,7 +24,9 @@ class TitleScene(Scene):
             y += 70
         self.buttons.append(Button((cx - 170, y, 340, 56), "NEW GAME", self.new, T.CYAN, pygame.K_n, key_label="N"))
         y += 70
-        self.buttons.append(Button((cx - 170, y, 340, 56), "QUIT", app.quit, T.DIM, pygame.K_ESCAPE, key_label="ESC"))
+        if not config.WEB:
+            self.buttons.append(Button((cx - 170, y, 340, 56), "QUIT", app.quit, T.DIM, pygame.K_ESCAPE,
+                                       key_label="ESC"))
         self.glitch_t = 0.0
 
     def cont(self):

@@ -1,9 +1,14 @@
 """Configuration: paths, .env loading and API settings."""
 import os
+import sys
 from pathlib import Path
 
+WEB = sys.platform == "emscripten"            # running in the browser via pygbag
+FROZEN = getattr(sys, "frozen", False)        # running as a PyInstaller app
+
 PACKAGE_DIR = Path(__file__).resolve().parent
-PROJECT_DIR = PACKAGE_DIR.parent
+# .env lives next to the .exe for desktop builds, at the repo root otherwise.
+PROJECT_DIR = Path(sys.executable).resolve().parent if FROZEN else PACKAGE_DIR.parent
 DATA_DIR = PACKAGE_DIR / "data"
 SEED_FILE = DATA_DIR / "questions.json"
 
@@ -34,7 +39,8 @@ def db_path() -> Path:
 
 
 # ---- Question APIs ---------------------------------------------------------
-ONLINE = os.getenv("CAREER_ZERO_OFFLINE", "0") != "1"
+# Browsers block the background thread and cross-site API calls, so the web build stays offline.
+ONLINE = os.getenv("CAREER_ZERO_OFFLINE", "0") != "1" and not WEB
 OPENTDB_ENABLED = os.getenv("OPENTDB_ENABLED", "1") == "1"
 QUIZAPI_KEY = os.getenv("QUIZAPI_KEY", "").strip()
 QUIZAPI_URL = os.getenv("QUIZAPI_URL", "https://quizapi.io/api/v1/questions")

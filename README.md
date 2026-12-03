@@ -7,6 +7,16 @@ Communication), beating their bosses, and finally facing **THE ARCHITECT** in a 
 The game tracks your mastery of every skill, adapts question difficulty to you, never repeats questions too soon,
 and **keeps pulling new questions from live APIs** while you play.
 
+## Play
+
+- **In your browser:** https://balasudhan1807.github.io/CAREER-ZERO/ (click once to start, which also enables sound)
+- **Download (full version with live API questions):** [latest release](https://github.com/BALASUDHAN1807/CAREER-ZERO/releases/latest) for Windows, macOS and Linux
+
+The web build runs the same game with the built-in question bank. Browsers don't allow the background
+fetching that pulls live questions, so for that use a download or run from source.
+
+> The apps aren't code-signed. On Windows click **More info → Run anyway**. On macOS right-click the app and choose **Open**.
+
 ![Campaign map](docs/screenshots/map.png)
 
 | Boss battle | Career DNA |
@@ -75,6 +85,22 @@ Then add your keys to `.env`:
 GEMINI_API_KEY=your-gemini-key
 QUIZAPI_KEY=your-quizapi-key
 ```
+
+## Building
+
+```bash
+# Desktop app (output in dist/)
+pip install pyinstaller
+python tools/build_desktop.py
+
+# Web build (output in build/web-src/build/web)
+pip install pygbag
+mkdir -p build/web-src && cp -r main.py career_zero build/web-src/
+python -m pygbag --build build/web-src
+```
+
+GitHub Actions does both automatically. Every push to `main` runs the tests and redeploys the web build to
+GitHub Pages, and pushing a tag like `v3.1.0` builds the Windows, macOS and Linux apps and attaches them to a release.
 
 ## Controls
 
