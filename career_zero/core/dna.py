@@ -1,6 +1,6 @@
 """Career DNA: a play-style profile computed from your real answer telemetry."""
-import statistics
-from typing import Any, Dict, List
+import math
+from typing import Any, Dict, List, Sequence
 
 MIN_ATTEMPTS = 12
 PRESSURE_MODES = ("boss", "raid", "final")
@@ -18,6 +18,17 @@ ARCHETYPES = {
 }
 
 
+# Small helpers instead of the statistics module, which the pygbag web runtime doesn't ship.
+def _mean(xs: Sequence[float]) -> float:
+    xs = list(xs)
+    return sum(xs) / len(xs)
+
+
+def _pstdev(xs: Sequence[float]) -> float:
+    m = _mean(xs)
+    return math.sqrt(sum((x - m) ** 2 for x in xs) / len(xs))
+
+
 def _clamp(x: float) -> int:
     return int(round(max(0.0, min(100.0, x))))
 
@@ -29,11 +40,11 @@ def compute(attempts: List[Dict[str, Any]], masteries: Dict[str, float], campaig
     acc = sum(a["correct"] for a in attempts) / n * 100 if n else 0.0
 
     ratios = [min(1.0, a["seconds"] / max(1.0, a["time_limit"])) for a in attempts]
-    speed = 100 - (statistics.mean(ratios) * 100 if ratios else 50)
+    speed = 100 - (_mean(ratios) * 100 if ratios else 50)
 
     chunks = [attempts[i:i + 5] for i in range(0, n - n % 5, 5)]
     rates = [sum(a["correct"] for a in c) / 5 for c in chunks]
-    spread = statistics.pstdev(rates) * 200 if len(rates) >= 2 else 30
+    spread = _pstdev(rates) * 200 if len(rates) >= 2 else 30
     consistency = (100 - spread) * min(1.0, acc / 60)
 
     skills_tried = {a["skill"] for a in attempts}
@@ -55,7 +66,7 @@ def compute(attempts: List[Dict[str, Any]], masteries: Dict[str, float], campaig
         memory = vault_retention if vault_size else 0
 
     communication = (masteries.get("communication", 35) * 2 + masteries.get("interview", 35)) / 3
-    technical = statistics.mean(masteries.get(s, 35) for s in ("dsa", "sql", "debugging", "complexity",
+    technical = _mean(masteries.get(s, 35) for s in ("dsa", "sql", "debugging", "complexity",
                                                                  "cs_fundamentals"))
     vectors = {"speed": speed, "accuracy": acc, "consistency": consistency, "exploration": exploration,
                "risk": risk, "pressure": pressure, "memory": memory, "communication": communication,
