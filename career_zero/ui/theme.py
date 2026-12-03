@@ -1,4 +1,5 @@
 """Cyberpunk look: colours, fonts, text wrapping and drawing helpers."""
+from __future__ import annotations  # pygbag loads pygame.font lazily, so keep hints unevaluated
 import math
 import random
 from functools import lru_cache
