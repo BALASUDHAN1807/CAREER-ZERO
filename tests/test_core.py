@@ -343,3 +343,28 @@ def test_old_save_gets_squad_and_vault(tmp_path):
     db.conn.commit()
     e2 = GameEngine(db)
     assert "squad" in e2.player and e2.vault_summary()["total"] == 1
+
+
+def test_web_save_survives_reload(tmp_path, monkeypatch):
+    import sys
+    import types
+    from career_zero import webstore
+
+    class FakeStorage(dict):
+        def getItem(self, k):
+            return self.get(k)
+
+        def setItem(self, k, v):
+            self[k] = v
+
+    store = FakeStorage()
+    monkeypatch.setitem(sys.modules, "platform", types.SimpleNamespace(window=types.SimpleNamespace(localStorage=store)))
+    monkeypatch.setattr(config, "WEB", True)
+    path = tmp_path / "web.db"
+    e = GameEngine(Database(path))
+    e.new_game("webby", "DATA_ANALYST")
+    e.db.close()
+    assert webstore.persist(path)
+    path.unlink()                                    # page reload wipes the file system
+    assert webstore.restore(path)
+    assert GameEngine(Database(path)).player["name"] == "WEBBY"

@@ -4,7 +4,7 @@ import sys
 
 import pygame
 
-from . import config
+from . import config, webstore
 from .core.db import Database
 from .core.engine import GameEngine
 from .core.fetchers import FetchManager
@@ -20,7 +20,9 @@ class App:
         self.screen = pygame.display.set_mode((config.WIDTH, config.HEIGHT), flags)
         self.clock = pygame.time.Clock()
         self.audio = Audio(config.SOUND and not headless)
-        self.db = Database(db_path or config.db_path())
+        self.db_file = db_path or config.db_path()
+        webstore.restore(self.db_file)
+        self.db = Database(self.db_file)
         fetcher = FetchManager(self.db.get, self.db.set) if config.ONLINE else None
         self.engine = GameEngine(self.db, fetcher)
         self.bg = T.Background((config.WIDTH, config.HEIGHT))
@@ -69,6 +71,7 @@ class App:
         if self._next:
             self.scene, self._next = self._next, None
             self.fade = 1.0
+            webstore.persist(self.db_file)       # web build: keep progress across reloads
         self.fade = max(0.0, self.fade - dt * 4)
 
     def render(self):
