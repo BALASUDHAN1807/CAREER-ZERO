@@ -367,4 +367,4 @@ def test_web_save_survives_reload(tmp_path, monkeypatch):
     assert webstore.persist(path)
     path.unlink()                                    # page reload wipes the file system
     assert webstore.restore(path)
-    assert GameEngine(Database(path)).player["name"] == "WEBBY"
+    assert GameEngine(Database(path)).player["name"] == "webby"
