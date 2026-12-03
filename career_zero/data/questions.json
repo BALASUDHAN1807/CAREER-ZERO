@@ -1,0 +1,3750 @@
+[
+ {
+  "id": "seed:DSA_ARRAY_001",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 1,
+  "title": "Duplicate Scan",
+  "question": "A stream buffer contains duplicate index references.\nIdentify the duplicate number in the sequence [2, 7, 4, 7, 9].",
+  "explanation": "7 appears twice in stream.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "2",
+   "7",
+   "4",
+   "9"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "seed:DSA_ARRAY_002",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 1,
+  "title": "Missing Element",
+  "question": "A contiguous sensor array from 1 to 5 has a dropped packet.\nWhich number is missing from the stream [1, 2, 4, 5]?",
+  "explanation": "3 is missing from contiguous range.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_ARRAY_003",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 2,
+  "title": "Two Sum Target",
+  "question": "Target sum is 14. Identify the pair element for 6 in array [3, 6, 8, 11].\nWhich element pairs with 6 to yield target 14?",
+  "explanation": "6 + 8 = 14.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "3",
+   "8",
+   "11",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "seed:DSA_ARRAY_004",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 2,
+  "title": "Two-Pointer Array Reversal",
+  "question": "Arrange pointers left=0 and right=n-1 with element swaps.",
+  "explanation": "Two-pointer reversal in O(N) time.",
+  "source": "seed",
+  "kind": "order",
+  "options": [
+   "left = 0, right = len(arr) - 1",
+   "while left < right:",
+   "arr[left], arr[right] = arr[right], arr[left]",
+   "left += 1; right -= 1"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "seed:DSA_ARRAY_005",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 2,
+  "title": "Max Subarray Sum (Kadane)",
+  "question": "Identify the maximum contiguous subarray sum in [-2, 1, -3, 4, -1, 2, 1, -5, 4].\nWhat is the maximum contiguous subarray sum?",
+  "explanation": "Subarray [4, -1, 2, 1] sum = 6.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "seed:DSA_ARRAY_006",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 3,
+  "title": "Sliding Window Maximum",
+  "question": "For array [1, 3, -1, -3, 5, 3, 6, 7] and window k=3, what is maximum in 2nd window [3, -1, -3]?",
+  "explanation": "Max of [3, -1, -3] is 3.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "3",
+   "-1",
+   "5",
+   "1"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_ARRAY_007",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 1,
+  "title": "Array Shift Prepend Cost",
+  "question": "Prepend an element to array of size N.\nWhat is time complexity of prepending to fixed array?",
+  "explanation": "Requires shifting all N elements.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(N)",
+   "O(1)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_ARRAY_008",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 2,
+  "title": "Find Peak Element Index",
+  "question": "In array [1, 2, 3, 1], which index is a local peak?",
+  "explanation": "3 > 2 and 3 > 1.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Index 2 (value 3)",
+   "Index 0"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_ARRAY_009",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 2,
+  "title": "Rotate Array by K Steps",
+  "question": "Rotate [1, 2, 3, 4, 5, 6, 7] to right by 3 steps.\nWhat is resulting array head?",
+  "explanation": "Cyclic rotation.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "[5, 6, 7, 1, 2, 3, 4]",
+   "[4, 5, 6, 7, 1, 2, 3]"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_ARRAY_010",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 2,
+  "title": "Product of Array Except Self",
+  "question": "For [1, 2, 3, 4], compute prefix & suffix products.\nWhat is result at index 0?",
+  "explanation": "Excludes index 0: 2*3*4 = 24.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "24 (2*3*4)",
+   "12"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_ARRAY_011",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 3,
+  "title": "Trapping Rain Water Height",
+  "question": "Given elevation heights [0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1].\nHow much water is trapped at index 2 (height 0 between 1 and 2)?",
+  "explanation": "min(1, 2) - 0 = 1.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "1 Unit",
+   "2 Units"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_ARRAY_012",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 2,
+  "title": "Merge Sorted Array In-Place",
+  "question": "Merge [1, 2, 3] and [2, 5, 6] backwards.\nWhich pointer direction avoids element overwrites?",
+  "explanation": "Prevents overwriting unmerged values.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Backwards (from end)",
+   "Forwards (from start)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_ARRAY_013",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 2,
+  "title": "Container With Most Water",
+  "question": "Lines at height [1, 8, 6, 2, 5, 4, 8, 3, 7].\nWhich pointer should move inward?",
+  "explanation": "Moving shorter line may find taller boundary.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "The shorter line pointer",
+   "The taller line pointer"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_ARRAY_014",
+  "skill": "dsa",
+  "topic": "arrays",
+  "difficulty": 1,
+  "title": "Majority Element (Boyer-Moore)",
+  "question": "Candidate count > n/2 in [3, 2, 3].\nWho is majority element?",
+  "explanation": "Boyer-Moore voting algorithm.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "3",
+   "2"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_STR_001",
+  "skill": "dsa",
+  "topic": "strings",
+  "difficulty": 1,
+  "title": "Palindrome Verification",
+  "question": "Token: 'radar'.\nIs 'radar' a palindrome?",
+  "explanation": "Reads same forward/reverse.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "YES",
+   "NO"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_STR_002",
+  "skill": "dsa",
+  "topic": "strings",
+  "difficulty": 2,
+  "title": "Valid Anagram Check",
+  "question": "Tokens: 'listen' & 'silent'.\nAre they anagrams?",
+  "explanation": "Identical character counts.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "YES",
+   "NO"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_STR_003",
+  "skill": "dsa",
+  "topic": "strings",
+  "difficulty": 2,
+  "title": "Longest Unique Substring",
+  "question": "'abcabcbb' unique length?",
+  "explanation": "'abc' has length 3.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "3 ('abc')",
+   "2"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_STR_004",
+  "skill": "dsa",
+  "topic": "strings",
+  "difficulty": 3,
+  "title": "String Compression",
+  "question": "'aabcccccaaa' compressed?",
+  "explanation": "Run-length format.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "a2b1c5a3",
+   "a5b1c5"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_STR_005",
+  "skill": "dsa",
+  "topic": "strings",
+  "difficulty": 2,
+  "title": "Reverse Words in String",
+  "question": "'the sky is blue' by word.\nOutput:",
+  "explanation": "Word reversal.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "'blue is sky the'",
+   "'eulb si yks eht'"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_STR_006",
+  "skill": "dsa",
+  "topic": "strings",
+  "difficulty": 2,
+  "title": "Valid Parentheses Balance",
+  "question": "String: '()[]{}'.\nIs expression balanced?",
+  "explanation": "Stack matching bracket pairs.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "BALANCED // Valid Stack",
+   "UNBALANCED"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_STR_007",
+  "skill": "dsa",
+  "topic": "strings",
+  "difficulty": 2,
+  "title": "Longest Common Prefix",
+  "question": "Strings: ['flower', 'flow', 'flight'].\nWhat is LCP?",
+  "explanation": "'fl' is common prefix.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "'fl'",
+   "'flow'"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_STR_008",
+  "skill": "dsa",
+  "topic": "strings",
+  "difficulty": 3,
+  "title": "Longest Palindromic Substring",
+  "question": "'babad' longest palindrome length?",
+  "explanation": "Expand around center.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "3 ('bab' or 'aba')",
+   "5"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_STR_009",
+  "skill": "dsa",
+  "topic": "strings",
+  "difficulty": 1,
+  "title": "String Lowercase ASCII Diff",
+  "question": "Difference between 'a' and 'A' ASCII?",
+  "explanation": "ASCII 'a' is 97, 'A' is 65 (diff 32).",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "32",
+   "26"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_STR_010",
+  "skill": "dsa",
+  "topic": "strings",
+  "difficulty": 2,
+  "title": "Group Shifted Strings",
+  "question": "Strings with identical successive differences.\nData structure:",
+  "explanation": "Difference vector as hash key.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Hash Map of diff tuples",
+   "Single Queue"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_HASH_001",
+  "skill": "dsa",
+  "topic": "hashing",
+  "difficulty": 1,
+  "title": "Hash Map Lookup Latency",
+  "question": "Average time complexity of hash lookup?",
+  "explanation": "Direct index hash computation.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(1)",
+   "O(N)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_HASH_002",
+  "skill": "dsa",
+  "topic": "hashing",
+  "difficulty": 2,
+  "title": "First Unique Character",
+  "question": "'leetcode' first unique char?",
+  "explanation": "'l' at index 0 occurs once.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "'l'",
+   "'e'"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_HASH_003",
+  "skill": "dsa",
+  "topic": "hashing",
+  "difficulty": 2,
+  "title": "Group Anagrams Key",
+  "question": "Optimal hash key for anagrams?",
+  "explanation": "Sorted string is canonical key.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Sorted character tuple",
+   "String length"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_HASH_004",
+  "skill": "dsa",
+  "topic": "hashing",
+  "difficulty": 3,
+  "title": "Longest Consecutive Sequence",
+  "question": "[100, 4, 200, 1, 3, 2] sequence length?",
+  "explanation": "O(N) with Hash Set.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "4 ([1,2,3,4])",
+   "3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_HASH_005",
+  "skill": "dsa",
+  "topic": "hashing",
+  "difficulty": 2,
+  "title": "Subarray Sum Equals K",
+  "question": "Count subarrays summing to k.\nOptimal approach:",
+  "explanation": "O(N) single pass lookup.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Prefix Sum + Frequency Map",
+   "Nested brute force"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_HASH_006",
+  "skill": "dsa",
+  "topic": "hashing",
+  "difficulty": 2,
+  "title": "LRU Cache Data Structures",
+  "question": "Which two data structures implement LRU cache in O(1)?",
+  "explanation": "O(1) get and put operations.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Hash Map + Doubly Linked List",
+   "Binary Heap + Array"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_HASH_007",
+  "skill": "dsa",
+  "topic": "hashing",
+  "difficulty": 1,
+  "title": "Hash Collision Resolution",
+  "question": "What is chaining in hash tables?",
+  "explanation": "Separate chaining handles collisions.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Storing colliding keys in a linked list at the same bucket",
+   "Overwriting existing key"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_HASH_008",
+  "skill": "dsa",
+  "topic": "hashing",
+  "difficulty": 2,
+  "title": "Open Addressing Probing",
+  "question": "Linear probing formula for collision at h(k)?",
+  "explanation": "Linear step scan.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "(h(k) + i) % table_size",
+   "h(k) * i"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_HASH_009",
+  "skill": "dsa",
+  "topic": "hashing",
+  "difficulty": 2,
+  "title": "Top K Frequent Elements",
+  "question": "Find k most frequent items in array.\nOptimal structure:",
+  "explanation": "O(N log K) time.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Hash Map + Min-Heap of size K (O(N log K))",
+   "Bubble sort frequency array"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_HASH_010",
+  "skill": "dsa",
+  "topic": "hashing",
+  "difficulty": 2,
+  "title": "Isomorphic Strings",
+  "question": "'egg' & 'add' one-to-one character mapping.\nAre they isomorphic?",
+  "explanation": "e->a, g->d bijective map.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "YES // 1:1 mapped",
+   "NO"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_SRCH_001",
+  "skill": "dsa",
+  "topic": "searching",
+  "difficulty": 1,
+  "title": "Binary Search Mid",
+  "question": "Array size 10 (0..9). Initial mid index?",
+  "explanation": "(0 + 9) // 2 = 4.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "4 or 5",
+   "9"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_SRCH_002",
+  "skill": "dsa",
+  "topic": "searching",
+  "difficulty": 2,
+  "title": "Search Rotated Array",
+  "question": "[4,5,6,7,0,1,2] search for 0. Which half is sorted?",
+  "explanation": "arr[left] <= arr[mid].",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Left Half [4..7]",
+   "Right Half"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_SRCH_003",
+  "skill": "dsa",
+  "topic": "searching",
+  "difficulty": 2,
+  "title": "First Bad Version",
+  "question": "API isBadVersion(n). Optimal search method?",
+  "explanation": "Find boundary in O(log N).",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Binary Search O(log N)",
+   "Linear Scan O(N)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_SRCH_004",
+  "skill": "dsa",
+  "topic": "searching",
+  "difficulty": 3,
+  "title": "Median of Two Sorted Arrays",
+  "question": "Find median of two arrays in O(log(min(m, n))).\nTechnique:",
+  "explanation": "Logarithmic partition search.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Binary search on partition split",
+   "Full merge O(m+n)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_SORT_001",
+  "skill": "dsa",
+  "topic": "sorting",
+  "difficulty": 1,
+  "title": "QuickSort Average Time",
+  "question": "Average time complexity of QuickSort?",
+  "explanation": "Divide and conquer with partition.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(N log N)",
+   "O(N^2)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_SORT_002",
+  "skill": "dsa",
+  "topic": "sorting",
+  "difficulty": 2,
+  "title": "Merge Sort Space Complexity",
+  "question": "What is standard space complexity of MergeSort?",
+  "explanation": "Requires auxiliary buffer.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(N) auxiliary memory",
+   "O(1)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_SORT_003",
+  "skill": "dsa",
+  "topic": "sorting",
+  "difficulty": 1,
+  "title": "Bubble Sort Worst Case",
+  "question": "Worst case time complexity of bubble sort?",
+  "explanation": "Nested pair comparisons.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(N^2)",
+   "O(N)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_SORT_004",
+  "skill": "dsa",
+  "topic": "sorting",
+  "difficulty": 2,
+  "title": "Dutch National Flag Sort",
+  "question": "Sort array of 0s, 1s, and 2s in single pass.\nPointers used:",
+  "explanation": "One-pass Dutch flag algorithm.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "3 Pointers (low, mid, high)",
+   "1 Pointer"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_SORT_005",
+  "skill": "dsa",
+  "topic": "sorting",
+  "difficulty": 2,
+  "title": "Heap Sort Time Guarantee",
+  "question": "Worst case time complexity of HeapSort?",
+  "explanation": "Guaranteed worst-case.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(N log N) strictly",
+   "O(N^2)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_SORT_006",
+  "skill": "dsa",
+  "topic": "sorting",
+  "difficulty": 1,
+  "title": "Insertion Sort Best Case",
+  "question": "Best case time for already sorted array?",
+  "explanation": "Inner loop breaks immediately.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(N)",
+   "O(N^2)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_TREE_001",
+  "skill": "dsa",
+  "topic": "recursion",
+  "difficulty": 1,
+  "title": "Base Case Termination",
+  "question": "Recursive base case condition for factorial(n)?",
+  "explanation": "Stops recursion stack.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "if n <= 1: return 1",
+   "if n == 0: return 0"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_TREE_002",
+  "skill": "dsa",
+  "topic": "recursion",
+  "difficulty": 2,
+  "title": "BST Inorder Traversal Property",
+  "question": "Inorder traversal of Binary Search Tree yields:\nProperty:",
+  "explanation": "Left < Root < Right.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Ascending sorted elements",
+   "Descending random order"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_TREE_003",
+  "skill": "dsa",
+  "topic": "recursion",
+  "difficulty": 2,
+  "title": "Max Depth of Binary Tree",
+  "question": "Formula for binary tree depth at root:\nFormula:",
+  "explanation": "Recursive height.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "1 + max(depth(left), depth(right))",
+   "depth(left) + depth(right)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_TREE_004",
+  "skill": "dsa",
+  "topic": "recursion",
+  "difficulty": 2,
+  "title": "Level Order Traversal Structure",
+  "question": "Data structure used for BFS tree traversal:\nStructure:",
+  "explanation": "FIFO queue level by level.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Queue (FIFO)",
+   "Stack (LIFO)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_TREE_005",
+  "skill": "dsa",
+  "topic": "recursion",
+  "difficulty": 3,
+  "title": "Lowest Common Ancestor in BST",
+  "question": "Nodes p and q in BST. If root.val > p and root.val > q:\nNext search step:",
+  "explanation": "Both values in left child.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Search Left Subtree",
+   "Search Right Subtree"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_TREE_006",
+  "skill": "dsa",
+  "topic": "recursion",
+  "difficulty": 2,
+  "title": "Validate BST Recurrence",
+  "question": "Valid BST condition for node with range (min_val, max_val):\nCondition:",
+  "explanation": "Strict interval bounds.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "min_val < node.val < max_val",
+   "node.val == root.val"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_TREE_007",
+  "skill": "dsa",
+  "topic": "recursion",
+  "difficulty": 2,
+  "title": "Invert Binary Tree",
+  "question": "Inverting a binary tree swaps:\nAction:",
+  "explanation": "Mirror reflection.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Left and Right child pointers recursively",
+   "Node values only"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DSA_TREE_008",
+  "skill": "dsa",
+  "topic": "recursion",
+  "difficulty": 3,
+  "title": "Binary Tree Maximum Path Sum",
+  "question": "Max path sum across any sequence of nodes.\nPost-order return value per node:",
+  "explanation": "Single branch return gain.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "node.val + max(0, max_left, max_right)",
+   "node.val * 2"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PCT_002",
+  "skill": "aptitude",
+  "topic": "percentages",
+  "difficulty": 1,
+  "title": "Server Memory Utilization",
+  "question": "Server memory expanded from 80 GB to 100 GB.\nWhat is percentage increase in RAM capacity?",
+  "explanation": "(20 / 80) * 100 = 25%.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "25%",
+   "20%"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PCT_003",
+  "skill": "aptitude",
+  "topic": "percentages",
+  "difficulty": 2,
+  "title": "Compound Growth Metric",
+  "question": "API throughput grows by 10% on Day 1 and 20% on Day 2.\nWhat is total compound growth?",
+  "explanation": "1.1 * 1.2 = 1.32 (+32%).",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "32%",
+   "30%"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PCT_004",
+  "skill": "aptitude",
+  "topic": "percentages",
+  "difficulty": 1,
+  "title": "Discount Calculation",
+  "question": "Cloud bill $200 with 15% discount.\nFinal bill?",
+  "explanation": "200 - 30 = 170.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "$170",
+   "$185"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PCT_005",
+  "skill": "aptitude",
+  "topic": "percentages",
+  "difficulty": 2,
+  "title": "Profit Margin Ratio",
+  "question": "Cost $80, Selling price $100.\nProfit percentage?",
+  "explanation": "20/80 = 25%.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "25%",
+   "20%"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PCT_006",
+  "skill": "aptitude",
+  "topic": "percentages",
+  "difficulty": 2,
+  "title": "Successive Percentage Discount",
+  "question": "Successive discounts of 20% and 10%.\nEffective single discount?",
+  "explanation": "100 -> 80 -> 72 (28% off).",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "28%",
+   "30%"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PCT_007",
+  "skill": "aptitude",
+  "topic": "percentages",
+  "difficulty": 1,
+  "title": "Fraction to Percentage",
+  "question": "Convert 3/8 to percentage.\nValue:",
+  "explanation": "3/8 * 100 = 37.5%.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "37.5%",
+   "35.0%"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PCT_008",
+  "skill": "aptitude",
+  "topic": "percentages",
+  "difficulty": 2,
+  "title": "Salary Reduction Compensation",
+  "question": "Salary decreased by 20%. By what % must it rise to return to original?",
+  "explanation": "20 / 80 = 25%.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "25%",
+   "20%"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PCT_009",
+  "skill": "aptitude",
+  "topic": "percentages",
+  "difficulty": 2,
+  "title": "Population Growth",
+  "question": "City population 50,000 grows by 10% annually for 2 years.\nPopulation after 2 years?",
+  "explanation": "50,000 * 1.21 = 60,500.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "60,500",
+   "60,000"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PCT_010",
+  "skill": "aptitude",
+  "topic": "percentages",
+  "difficulty": 3,
+  "title": "Election Vote Margin",
+  "question": "Candidate A wins 56% of total 15,000 votes.\nVote margin over Candidate B (44%)?",
+  "explanation": "12% of 15,000 = 1,800.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "1,800 votes (12%)",
+   "1,500 votes"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_RAT_001",
+  "skill": "aptitude",
+  "topic": "ratios",
+  "difficulty": 1,
+  "title": "Cluster Nodes Ratio",
+  "question": "GPU cluster: 30 compute, 45 storage nodes.\nSimplified ratio:",
+  "explanation": "30:45 = 2:3.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "2 : 3",
+   "3 : 2"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_RAT_002",
+  "skill": "aptitude",
+  "topic": "ratios",
+  "difficulty": 2,
+  "title": "Request Distribution",
+  "question": "Divide 1200 requests in ratio 1 : 2 : 3.\nHighest server share?",
+  "explanation": "3/6 * 1200 = 600.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "600",
+   "400"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_RAT_003",
+  "skill": "aptitude",
+  "topic": "ratios",
+  "difficulty": 1,
+  "title": "Speed Ratio",
+  "question": "Car A is 60 km/h, Car B is 90 km/h.\nSpeed ratio A:B?",
+  "explanation": "60:90 = 2:3.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "2 : 3",
+   "3 : 2"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_RAT_004",
+  "skill": "aptitude",
+  "topic": "ratios",
+  "difficulty": 2,
+  "title": "Mixture Ratio",
+  "question": "Milk and water in ratio 4:1 in 50L total.\nWater volume:",
+  "explanation": "1/5 * 50 = 10L.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "10 Litres",
+   "12.5 Litres"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_RAT_005",
+  "skill": "aptitude",
+  "topic": "ratios",
+  "difficulty": 2,
+  "title": "Triplicate Ratio",
+  "question": "What is the duplicate ratio of 3 : 4?",
+  "explanation": "3^2 : 4^2 = 9:16.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "9 : 16",
+   "6 : 8"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_RAT_006",
+  "skill": "aptitude",
+  "topic": "ratios",
+  "difficulty": 2,
+  "title": "Fourth Proportional",
+  "question": "Find 4th proportional to 4, 9, 12.\n4th value x:",
+  "explanation": "4/9 = 12/x -> x = 27.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "27",
+   "24"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_RAT_007",
+  "skill": "aptitude",
+  "topic": "ratios",
+  "difficulty": 2,
+  "title": "Coin Denominations Ratio",
+  "question": "$1, 50c, 25c coins in ratio 1:2:3 total $11.\nNumber of 50c coins?",
+  "explanation": "Value per unit = $2.75 -> 4 units.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "8 Coins",
+   "10 Coins"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_RAT_008",
+  "skill": "aptitude",
+  "topic": "ratios",
+  "difficulty": 1,
+  "title": "Inverse Ratio",
+  "question": "Inverse ratio of 5 : 7 is:\nInverse:",
+  "explanation": "Reciprocal 1/5 : 1/7 = 7:5.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "7 : 5",
+   "10 : 14"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_RAT_009",
+  "skill": "aptitude",
+  "topic": "ratios",
+  "difficulty": 2,
+  "title": "Age Ratio 5 Years Ago",
+  "question": "Present ages ratio 7:5. 5 years ago it was 6:4.\nPresent age of elder?",
+  "explanation": "x = 5 -> 7*5 = 35.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "35 Years",
+   "30 Years"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_RAT_010",
+  "skill": "aptitude",
+  "topic": "ratios",
+  "difficulty": 3,
+  "title": "Compound Ratio Calculation",
+  "question": "Compound ratio of (2:3), (6:5), and (10:9):\nCompound value:",
+  "explanation": "(2*6*10)/(3*5*9) = 120/135 = 8/9 -> 4:3.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "4 : 3",
+   "2 : 1"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PROB_001",
+  "skill": "aptitude",
+  "topic": "probability",
+  "difficulty": 1,
+  "title": "Packet Drop Probability",
+  "question": "100 packets, 4 corrupted.\nIntact probability:",
+  "explanation": "96 / 100 = 0.96.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "0.96 (96%)",
+   "0.04"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PROB_002",
+  "skill": "aptitude",
+  "topic": "probability",
+  "difficulty": 2,
+  "title": "Dual Node Availability",
+  "question": "Two independent nodes each 90% online.\nBoth online probability:",
+  "explanation": "0.9 * 0.9 = 0.81.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "0.81 (81%)",
+   "0.90"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PROB_003",
+  "skill": "aptitude",
+  "topic": "probability",
+  "difficulty": 1,
+  "title": "Single Die Even Roll",
+  "question": "Probability of rolling even on 6-sided die.\nProbability:",
+  "explanation": "3 even out of 6.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "1/2",
+   "1/3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PROB_004",
+  "skill": "aptitude",
+  "topic": "probability",
+  "difficulty": 2,
+  "title": "At Least One Head",
+  "question": "2 coin flips, probability of >= 1 head.\nProbability:",
+  "explanation": "HH, HT, TH out of 4.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "3/4 (75%)",
+   "1/2"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PROB_005",
+  "skill": "aptitude",
+  "topic": "probability",
+  "difficulty": 2,
+  "title": "Card Deck Ace Draw",
+  "question": "Probability of drawing an Ace from standard 52-card deck.\nProbability:",
+  "explanation": "4 aces / 52 cards = 1/13.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "1/13 (4/52)",
+   "1/52"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PROB_006",
+  "skill": "aptitude",
+  "topic": "probability",
+  "difficulty": 2,
+  "title": "Marble Bag Without Replacement",
+  "question": "5 red, 3 blue marbles. Draw 2 red consecutively without replacement.\nProbability:",
+  "explanation": "(5/8) * (4/7) = 20/56 = 5/14.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "5/14",
+   "25/64"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PROB_007",
+  "skill": "aptitude",
+  "topic": "probability",
+  "difficulty": 3,
+  "title": "Dice Sum Equals 7",
+  "question": "Rolling two standard dice, probability sum is 7.\nProbability:",
+  "explanation": "6 pairs out of 36 combinations.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "1/6 (6/36)",
+   "1/12"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_PROB_008",
+  "skill": "aptitude",
+  "topic": "probability",
+  "difficulty": 3,
+  "title": "Complementary Failures",
+  "question": "System with 3 backup links each failing at 0.1 rate.\nAt least one link working probability:",
+  "explanation": "1 - (0.1)^3 = 0.999.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "0.999 (99.9%)",
+   "0.900"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_TIME_001",
+  "skill": "aptitude",
+  "topic": "time_and_work",
+  "difficulty": 2,
+  "title": "Concurrent Compiling",
+  "question": "Worker A in 6 hrs, B in 3 hrs.\nJoint time:",
+  "explanation": "1/6 + 1/3 = 1/2 -> 2 hrs.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "2 Hours",
+   "4.5 Hours"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_TIME_002",
+  "skill": "aptitude",
+  "topic": "time_and_work",
+  "difficulty": 2,
+  "title": "Cache Buffer Drain",
+  "question": "Pipe A fills in 10m, B empties in 15m.\nFill time:",
+  "explanation": "1/10 - 1/15 = 1/30.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "30 Minutes",
+   "25 Minutes"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_TIME_003",
+  "skill": "aptitude",
+  "topic": "time_and_work",
+  "difficulty": 1,
+  "title": "Speed Distance Time",
+  "question": "Travel 240 km in 4 hours.\nAverage speed:",
+  "explanation": "240 / 4 = 60.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "60 km/h",
+   "50 km/h"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_TIME_004",
+  "skill": "aptitude",
+  "topic": "time_and_work",
+  "difficulty": 2,
+  "title": "Opposite Direction Relative Speed",
+  "question": "Train A at 50 km/h, B at 70 km/h towards each other.\nRelative speed:",
+  "explanation": "50 + 70 = 120 km/h.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "120 km/h",
+   "20 km/h"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_TIME_005",
+  "skill": "aptitude",
+  "topic": "time_and_work",
+  "difficulty": 2,
+  "title": "Same Direction Train Overtake",
+  "question": "Train A at 80 km/h, Train B at 60 km/h in same direction.\nRelative speed:",
+  "explanation": "80 - 60 = 20 km/h.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "20 km/h",
+   "140 km/h"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_TIME_006",
+  "skill": "aptitude",
+  "topic": "time_and_work",
+  "difficulty": 2,
+  "title": "3 Workers Total Output",
+  "question": "A does work in 12 days, B in 15 days, C in 20 days.\nAll three working together:",
+  "explanation": "1/12 + 1/15 + 1/20 = 12/60 = 1/5.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "5 Days",
+   "6 Days"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_TIME_007",
+  "skill": "aptitude",
+  "topic": "time_and_work",
+  "difficulty": 2,
+  "title": "Train Platform Passing",
+  "question": "Train 150m long moving at 54 km/h (15 m/s) crosses 150m platform.\nTime in seconds:",
+  "explanation": "(150+150)/15 = 20s.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "20 Seconds",
+   "15 Seconds"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_TIME_008",
+  "skill": "aptitude",
+  "topic": "time_and_work",
+  "difficulty": 3,
+  "title": "Man-Days Proportion",
+  "question": "12 workers complete task in 10 days. How many workers needed for 6 days?",
+  "explanation": "12 * 10 = W * 6 -> W = 20.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "20 Workers",
+   "18 Workers"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_LOG_001",
+  "skill": "aptitude",
+  "topic": "logical_reasoning",
+  "difficulty": 1,
+  "title": "Geometric Progression",
+  "question": "2, 4, 8, 16, 32, __.\nNext number:",
+  "explanation": "Double each step.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "64",
+   "48"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_LOG_002",
+  "skill": "aptitude",
+  "topic": "logical_reasoning",
+  "difficulty": 2,
+  "title": "Syllogism Transitivity",
+  "question": "All routers are network devices. All network devices need power.\nConclusion:",
+  "explanation": "Transitive syllogism.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "All routers need power",
+   "No routers need power"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_LOG_003",
+  "skill": "aptitude",
+  "topic": "logical_reasoning",
+  "difficulty": 1,
+  "title": "Letter Series A, C, E, G",
+  "question": "A, C, E, G, __.\nNext letter:",
+  "explanation": "Skip 1 letter.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "I",
+   "H"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_LOG_004",
+  "skill": "aptitude",
+  "topic": "logical_reasoning",
+  "difficulty": 2,
+  "title": "Direction Sense",
+  "question": "Walk 10m North, 10m East, 10m South.\nDirection from start:",
+  "explanation": "Directly East.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "EAST",
+   "SOUTH"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_LOG_005",
+  "skill": "aptitude",
+  "topic": "logical_reasoning",
+  "difficulty": 2,
+  "title": "Blood Relations",
+  "question": "Only son of my mother.\nRelationship:",
+  "explanation": "Mother's only son is brother.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "BROTHER",
+   "FATHER"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_LOG_006",
+  "skill": "aptitude",
+  "topic": "logical_reasoning",
+  "difficulty": 2,
+  "title": "Coding Decoding",
+  "question": "If 'CAT' is coded as 'DBU' (+1), how is 'DOG' coded?",
+  "explanation": "+1 letter shift.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "EPH",
+   "EQH"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_LOG_007",
+  "skill": "aptitude",
+  "topic": "logical_reasoning",
+  "difficulty": 2,
+  "title": "Seating Arrangement",
+  "question": "5 agents in a line. A is left of B, C is right of B, D is left of A.\nWho is leftmost?",
+  "explanation": "Order: D, A, B, C.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "D",
+   "A"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_LOG_008",
+  "skill": "aptitude",
+  "topic": "logical_reasoning",
+  "difficulty": 3,
+  "title": "Clock Angle at 3:30",
+  "question": "Angle between hour and minute hand at 3:30.\nAngle degrees:",
+  "explanation": "|30*3 - 5.5*30| = |90 - 165| = 75.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "75 Degrees",
+   "90 Degrees"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_NUM_001",
+  "skill": "aptitude",
+  "topic": "number_systems",
+  "difficulty": 1,
+  "title": "Prime Number ID",
+  "question": "Which is a prime number?",
+  "explanation": "29 is prime.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "29",
+   "27"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_NUM_002",
+  "skill": "aptitude",
+  "topic": "number_systems",
+  "difficulty": 2,
+  "title": "GCD of 36 and 48",
+  "question": "GCD(36, 48):\nValue:",
+  "explanation": "GCD is 12.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "12",
+   "6"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_NUM_003",
+  "skill": "aptitude",
+  "topic": "number_systems",
+  "difficulty": 2,
+  "title": "LCM of 12 and 18",
+  "question": "LCM(12, 18):\nValue:",
+  "explanation": "LCM is 36.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "36",
+   "72"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_NUM_004",
+  "skill": "aptitude",
+  "topic": "number_systems",
+  "difficulty": 2,
+  "title": "Divisibility by 9",
+  "question": "Rule for number divisibility by 9:\nRule:",
+  "explanation": "Digit sum rule.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Sum of digits is divisible by 9",
+   "Last digit is 9"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_NUM_005",
+  "skill": "aptitude",
+  "topic": "number_systems",
+  "difficulty": 2,
+  "title": "Binary to Decimal 1011",
+  "question": "Convert binary 1011 to base 10.\nDecimal value:",
+  "explanation": "8 + 0 + 2 + 1 = 11.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "11",
+   "13"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_DATA_001",
+  "skill": "aptitude",
+  "topic": "data_interpretation",
+  "difficulty": 1,
+  "title": "Quarterly Sales Average",
+  "question": "Q1: 100, Q2: 150, Q3: 200.\nQuarterly average:",
+  "explanation": "(100+150+200)/3 = 150.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "150 Units",
+   "160 Units"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_DATA_002",
+  "skill": "aptitude",
+  "topic": "data_interpretation",
+  "difficulty": 2,
+  "title": "Pie Chart 90 Degrees",
+  "question": "Engineering 90 degrees of 360-degree chart.\nPercentage:",
+  "explanation": "90/360 = 25%.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "25%",
+   "30%"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:APT_DATA_003",
+  "skill": "aptitude",
+  "topic": "data_interpretation",
+  "difficulty": 2,
+  "title": "Growth Trend Delta",
+  "question": "Revenue from $4M to $6M.\nPercentage increase:",
+  "explanation": "2/4 = 50%.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "50%",
+   "40%"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_SEL_001",
+  "skill": "sql",
+  "topic": "select",
+  "difficulty": 1,
+  "title": "Column Projection",
+  "question": "Construct query: Retrieve employee names and salaries.",
+  "explanation": "Selects columns.",
+  "source": "seed",
+  "kind": "order",
+  "options": [
+   "SELECT",
+   "name, salary",
+   "FROM",
+   "employees"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "seed:SQL_WHR_001",
+  "skill": "sql",
+  "topic": "where",
+  "difficulty": 1,
+  "title": "Salary Filter",
+  "question": "Retrieve employees with salary > 50,000.",
+  "explanation": "Filters records.",
+  "source": "seed",
+  "kind": "order",
+  "options": [
+   "SELECT *",
+   "FROM employees",
+   "WHERE",
+   "salary > 50000"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "seed:SQL_JOIN_001",
+  "skill": "sql",
+  "topic": "join",
+  "difficulty": 2,
+  "title": "Inner Join vs Left Join",
+  "question": "Retrieve all departments including zero active employee assigned.\nRequired JOIN type:",
+  "explanation": "LEFT JOIN preserves unmatched left rows.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "LEFT JOIN",
+   "INNER JOIN"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_JOIN_002",
+  "skill": "sql",
+  "topic": "join",
+  "difficulty": 2,
+  "title": "SQL Join Table Linkage",
+  "question": "Join employees with departments on dept_id. Arrange the blocks in order.",
+  "explanation": "Inner join syntax.",
+  "source": "seed",
+  "kind": "order",
+  "options": [
+   "SELECT e.name, d.dept_name",
+   "FROM employees e",
+   "INNER JOIN departments d",
+   "ON e.dept_id = d.id"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "seed:SQL_GRP_001",
+  "skill": "sql",
+  "topic": "group_by",
+  "difficulty": 2,
+  "title": "Group By Aggregate Filtering",
+  "question": "Filter aggregated groups having count > 5.\nClause used:",
+  "explanation": "HAVING filters post-aggregation.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "HAVING",
+   "WHERE"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_AGG_001",
+  "skill": "sql",
+  "topic": "aggregation",
+  "difficulty": 1,
+  "title": "Average Salary Aggregate",
+  "question": "Calculate average salary:\nAggregate function:",
+  "explanation": "AVG() function.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "AVG(salary)",
+   "MEAN(salary)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_SEL_002",
+  "skill": "sql",
+  "topic": "select",
+  "difficulty": 1,
+  "title": "Distinct Values",
+  "question": "Select unique department names.\nKeyword:",
+  "explanation": "Deduplicates rows.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "DISTINCT",
+   "UNIQUE"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_WHR_002",
+  "skill": "sql",
+  "topic": "where",
+  "difficulty": 1,
+  "title": "Pattern Matching LIKE",
+  "question": "Find names starting with 'A'.\nWHERE clause:",
+  "explanation": "% wildcard match.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "WHERE name LIKE 'A%'",
+   "WHERE name LIKE '%A'"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_WHR_003",
+  "skill": "sql",
+  "topic": "where",
+  "difficulty": 2,
+  "title": "NULL Checking",
+  "question": "Find employees without a manager.\nPredicate:",
+  "explanation": "IS NULL syntax.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "WHERE manager_id IS NULL",
+   "WHERE manager_id = NULL"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_ORD_001",
+  "skill": "sql",
+  "topic": "order_by",
+  "difficulty": 1,
+  "title": "Descending Sort",
+  "question": "Order from highest to lowest salary.\nClause:",
+  "explanation": "DESC sort.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "ORDER BY salary DESC",
+   "ORDER BY salary ASC"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_ORD_002",
+  "skill": "sql",
+  "topic": "order_by",
+  "difficulty": 2,
+  "title": "Limit Offset Pagination",
+  "question": "Retrieve page 2 (items 11 to 20).\nClause:",
+  "explanation": "Pagination window.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "LIMIT 10 OFFSET 10",
+   "LIMIT 20 OFFSET 10"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_AGG_002",
+  "skill": "sql",
+  "topic": "aggregation",
+  "difficulty": 2,
+  "title": "Count Non-Null",
+  "question": "COUNT(col) behavior:\nReturns:",
+  "explanation": "Ignores NULLs.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Count of non-NULL values",
+   "All rows including NULLs"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_JOIN_003",
+  "skill": "sql",
+  "topic": "join",
+  "difficulty": 2,
+  "title": "Full Outer Join",
+  "question": "Return all rows from both tables matched or not.\nType:",
+  "explanation": "Preserves both tables.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "FULL OUTER JOIN",
+   "CROSS JOIN"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_JOIN_004",
+  "skill": "sql",
+  "topic": "join",
+  "difficulty": 2,
+  "title": "Self Join",
+  "question": "Find employees and their managers from same table.\nTechnique:",
+  "explanation": "Aliases on same table.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "SELF JOIN with aliases",
+   "NATURAL JOIN"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_SUB_001",
+  "skill": "sql",
+  "topic": "subquery",
+  "difficulty": 2,
+  "title": "Subquery with IN",
+  "question": "Employees in departments located in London.\nClause:",
+  "explanation": "Subquery filter.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "WHERE dept_id IN (SELECT id FROM depts WHERE city='London')",
+   "WHERE dept_id = 'London'"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_SUB_002",
+  "skill": "sql",
+  "topic": "subquery",
+  "difficulty": 3,
+  "title": "Correlated EXISTS",
+  "question": "Check if customer has at least 1 order.\nPredicate:",
+  "explanation": "Terminates on first match.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "WHERE EXISTS (SELECT 1 FROM orders WHERE customer_id = c.id)",
+   "WHERE count(orders) > 0"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_IDX_001",
+  "skill": "sql",
+  "topic": "indexing",
+  "difficulty": 2,
+  "title": "B-Tree Index Benefit",
+  "question": "Why index foreign keys?",
+  "explanation": "B-Tree indexing speed.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Accelerate JOINs from O(N) to O(log N)",
+   "Save disk storage"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_TRN_001",
+  "skill": "sql",
+  "topic": "transactions",
+  "difficulty": 2,
+  "title": "ACID Atomicity",
+  "question": "'A' in ACID stands for:\nProperty:",
+  "explanation": "All-or-nothing commit.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Atomicity (All-or-nothing)",
+   "Availability"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_TRN_002",
+  "skill": "sql",
+  "topic": "transactions",
+  "difficulty": 3,
+  "title": "Serializable Isolation",
+  "question": "Isolation level preventing phantom reads:\nLevel:",
+  "explanation": "Strict isolation.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "SERIALIZABLE",
+   "READ COMMITTED"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_VIW_001",
+  "skill": "sql",
+  "topic": "views",
+  "difficulty": 1,
+  "title": "View Definition",
+  "question": "What is a SQL View?",
+  "explanation": "Encapsulates query.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "A virtual table based on SQL query",
+   "A physical table copy"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_WIN_001",
+  "skill": "sql",
+  "topic": "window_functions",
+  "difficulty": 3,
+  "title": "ROW_NUMBER() Syntax",
+  "question": "Sequential rank partitioned by department:\nSyntax:",
+  "explanation": "Window ranking.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "ROW_NUMBER() OVER (PARTITION BY dept_id ORDER BY salary DESC)",
+   "RANK() GROUP BY dept_id"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_WIN_002",
+  "skill": "sql",
+  "topic": "window_functions",
+  "difficulty": 3,
+  "title": "DENSE_RANK Gap Behavior",
+  "question": "When ranks tie at 2, what is next rank in DENSE_RANK?",
+  "explanation": "Consecutive numbering.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Rank 3 (No gaps)",
+   "Rank 4 (Leaves gap)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_CAS_001",
+  "skill": "sql",
+  "topic": "conditional",
+  "difficulty": 2,
+  "title": "CASE WHEN Expression",
+  "question": "Categorize salary: > 100k -> HIGH else NORMAL.\nSyntax:",
+  "explanation": "Conditional block.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "CASE WHEN salary > 100000 THEN 'HIGH' ELSE 'NORMAL' END",
+   "IF salary > 100k"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_UNI_001",
+  "skill": "sql",
+  "topic": "set_operations",
+  "difficulty": 1,
+  "title": "UNION Deduplication",
+  "question": "Combine two queries and eliminate duplicate rows:\nOperator:",
+  "explanation": "Deduplicates results.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "UNION",
+   "UNION ALL"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_EXP_001",
+  "skill": "sql",
+  "topic": "optimization",
+  "difficulty": 2,
+  "title": "EXPLAIN Plan Seq Scan",
+  "question": "Query plan shows Sequential Scan on 10M rows.\nFix:",
+  "explanation": "Replaces O(N) scan with index.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Add Index on filtered column",
+   "Delete rows"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_UPS_001",
+  "skill": "sql",
+  "topic": "dml",
+  "difficulty": 2,
+  "title": "Upsert ON CONFLICT",
+  "question": "Insert row or update on key duplicate:\nClause:",
+  "explanation": "Upsert clause.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "ON CONFLICT(id) DO UPDATE SET ...",
+   "ON ERROR IGNORE"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:SQL_TYP_001",
+  "skill": "sql",
+  "topic": "types",
+  "difficulty": 1,
+  "title": "VARCHAR vs CHAR",
+  "question": "Difference between VARCHAR and CHAR:\nDifference:",
+  "explanation": "VARCHAR saves memory.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "VARCHAR is variable length; CHAR is fixed padded",
+   "VARCHAR stores only numbers"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:PS_SYS_002",
+  "skill": "problem_solving",
+  "topic": "systems_thinking",
+  "difficulty": 2,
+  "title": "Microservice Latency Cascade",
+  "question": "Service C timing out exhausts pools in A.\nPattern:",
+  "explanation": "Fast-fails failing services.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Circuit Breaker Pattern",
+   "Infinite Retry"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:PS_OPT_001",
+  "skill": "problem_solving",
+  "topic": "optimization",
+  "difficulty": 2,
+  "title": "Caching Strategy Selection",
+  "question": "99% reads with rare writes on catalog.\nArchitecture:",
+  "explanation": "Offloads database.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Read-Through Cache with TTL",
+   "Direct DB reads"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:PS_DEC_001",
+  "skill": "problem_solving",
+  "topic": "decision_making",
+  "difficulty": 1,
+  "title": "Load Balancer Algorithm",
+  "question": "5 homogeneous backend servers.\nAlgorithm:",
+  "explanation": "Even distribution.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Round Robin",
+   "Random Forest"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DBG_LOOP_001",
+  "skill": "debugging",
+  "topic": "loops",
+  "difficulty": 1,
+  "title": "Off-By-One Index",
+  "question": "IndexError: out of range.\nFix: for (let i = 0; i <= arr.length; i++)",
+  "explanation": "0 to len-1 bounds.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "for (let i = 0; i < arr.length; i++)",
+   "for (let i = 1; i <= arr.length; i++)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DBG_COND_001",
+  "skill": "debugging",
+  "topic": "conditions",
+  "difficulty": 1,
+  "title": "Assignment vs Equality",
+  "question": "Condition always true.\nFix: if (status = 'active')",
+  "explanation": "Triple equals strict equality.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "if (status === 'active')",
+   "if (status == true)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DBG_NULL_001",
+  "skill": "debugging",
+  "topic": "null_handling",
+  "difficulty": 2,
+  "title": "Null Pointer Exception",
+  "question": "Cannot read property of undefined.\nFix optional chaining:",
+  "explanation": "Optional chaining guard.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "const name = user?.profile?.name || 'Anonymous'",
+   "const name = user.profile.name"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:DBG_ASYNC_001",
+  "skill": "debugging",
+  "topic": "functions",
+  "difficulty": 2,
+  "title": "Unawaited Promise",
+  "question": "Returns [object Promise].\nFix async/await:",
+  "explanation": "Awaits promise.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "const data = await response.json();",
+   "const data = response.json();"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:COMM_TEAM_001",
+  "skill": "communication",
+  "topic": "teamwork",
+  "difficulty": 1,
+  "title": "Deadline Friction",
+  "question": "Lead says client window closing.\nRespond constructively:",
+  "explanation": "Accountability.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "That is your job as lead.",
+   "Understood. I will re-triage non-critical features and unblock the pipeline now."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "seed:COMM_CONF_001",
+  "skill": "communication",
+  "topic": "conflict",
+  "difficulty": 2,
+  "title": "PR Disagreement",
+  "question": "Architect opposes PR in public channel.\nResolve disagreement:",
+  "explanation": "Focus on data.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Set up a brief 1-on-1 to review benchmark tradeoffs and agree on criteria.",
+   "Escalate to Director."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:COMP_RTE_001",
+  "skill": "complexity",
+  "topic": "big_o",
+  "difficulty": 1,
+  "title": "Hash vs Nested Loop",
+  "question": "Route packets with optimal complexity.\nChoose route:",
+  "explanation": "O(N) dominates O(N^2).",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(N) Hash Map Scan",
+   "O(N^2) Nested Loop"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:COMP_RTE_002",
+  "skill": "complexity",
+  "topic": "big_o",
+  "difficulty": 2,
+  "title": "Binary vs Linear Search",
+  "question": "1,000,000 sorted records search.\nOptimal route:",
+  "explanation": "Logarithmic speed.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(log N) Binary Search (~20 ops)",
+   "O(N) Linear (~1,000,000 ops)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:INT_TECH_001",
+  "skill": "interview",
+  "topic": "technical",
+  "difficulty": 2,
+  "title": "Two-Pointer Strategy",
+  "question": "Architect evaluates array scan memory bounds.\nExplain two-pointer scan under strict memory limits.",
+  "explanation": "O(1) in-place scan.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Dual converging pointers at boundaries for O(N) time and O(1) space.",
+   "Allocate full 2D matrix."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "seed:INT_BEH_001",
+  "skill": "interview",
+  "topic": "behavioral",
+  "difficulty": 2,
+  "title": "Outage Incident Leadership",
+  "question": "Architect evaluates composure during live outages.\nDe-escalate team conflicts during critical outage:",
+  "explanation": "Blameless incident management.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Establish incident commander, rollback safely, run blameless postmortem.",
+   "Publicly debate blame."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:000",
+  "skill": "communication",
+  "topic": "teamwork",
+  "difficulty": 1,
+  "title": "Missed Deadline",
+  "question": "A teammate has missed two stand-up updates and their task is now blocking yours. What is the best first step?",
+  "explanation": "Start with a private, supportive check-in. Escalate only if that fails.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Message them privately to ask if they need help and agree on a plan",
+   "Report them to the manager immediately",
+   "Silently redo their task yourself",
+   "Mention it sarcastically in the team channel"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:001",
+  "skill": "communication",
+  "topic": "feedback",
+  "difficulty": 1,
+  "title": "Receiving Feedback",
+  "question": "Your code review gets 15 critical comments from a senior engineer. How should you respond?",
+  "explanation": "Treat review as learning: clarify, then act on the feedback.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Thank them, ask questions where unclear, and fix the issues",
+   "Defend every line of your code",
+   "Ignore comments you disagree with",
+   "Ask another reviewer who will approve faster"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:002",
+  "skill": "communication",
+  "topic": "stakeholders",
+  "difficulty": 2,
+  "title": "Scope Creep",
+  "question": "A client asks for a new feature two days before release. What is the most professional answer?",
+  "explanation": "Make trade-offs visible and give the stakeholder a real choice.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Explain the impact on timeline/quality and offer to schedule it for the next release",
+   "Agree and work overnight without telling anyone",
+   "Refuse without explanation",
+   "Ship the release late without informing them"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:003",
+  "skill": "communication",
+  "topic": "conflict",
+  "difficulty": 2,
+  "title": "Design Disagreement",
+  "question": "Two teammates strongly disagree on using SQL vs NoSQL for a project. As the lead, you should:",
+  "explanation": "Move the debate from opinions to agreed criteria.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Define the requirements, compare both options against them, and decide with data",
+   "Pick whichever teammate is more senior",
+   "Let them argue until one gives up",
+   "Use both databases to keep everyone happy"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:004",
+  "skill": "communication",
+  "topic": "explaining",
+  "difficulty": 1,
+  "title": "Explaining to Non-Tech",
+  "question": "A manager with no tech background asks why the app is slow. The best explanation is:",
+  "explanation": "Match the audience: analogy, impact, plan.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "A simple analogy plus the business impact and the fix timeline",
+   "A detailed walkthrough of database query plans",
+   "'It's complicated, trust me'",
+   "Blaming the previous developer"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:005",
+  "skill": "communication",
+  "topic": "ownership",
+  "difficulty": 2,
+  "title": "Your Bug in Production",
+  "question": "You realise a bug you shipped yesterday is corrupting some user data. What do you do first?",
+  "explanation": "Fast, honest escalation limits damage and builds trust.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Alert the team immediately, own it, and help contain the damage",
+   "Quietly fix it and hope no one noticed",
+   "Wait until someone reports it",
+   "Blame insufficient testing by QA"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:006",
+  "skill": "communication",
+  "topic": "meetings",
+  "difficulty": 1,
+  "title": "Unproductive Meetings",
+  "question": "Your team's weekly meeting keeps running 30 minutes over with no decisions. A good fix is:",
+  "explanation": "Agenda + owners + action items = productive meetings.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Share an agenda beforehand and end with clear action items and owners",
+   "Stop attending the meeting",
+   "Make the meeting longer",
+   "Only let the manager speak"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:007",
+  "skill": "communication",
+  "topic": "email",
+  "difficulty": 1,
+  "title": "Status Email",
+  "question": "Which subject line is best for a status update to a busy manager?",
+  "explanation": "A specific subject lets the reader grasp status without opening the mail.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "[Status] Payment API – on track, release Friday",
+   "Hi",
+   "Some updates and a few questions about stuff",
+   "URGENT!!! READ NOW"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:008",
+  "skill": "communication",
+  "topic": "listening",
+  "difficulty": 1,
+  "title": "Active Listening",
+  "question": "Which behaviour best shows active listening in a discussion?",
+  "explanation": "Paraphrasing confirms understanding.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Summarising what the other person said before responding",
+   "Planning your reply while they talk",
+   "Checking your phone to save time",
+   "Interrupting to finish their sentences"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:009",
+  "skill": "communication",
+  "topic": "teamwork",
+  "difficulty": 2,
+  "title": "New Joiner",
+  "question": "A new intern is too shy to ask questions and is stuck for days. As a teammate you should:",
+  "explanation": "Create psychological safety and a routine for questions.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Set up short daily check-ins and make it clear questions are welcome",
+   "Let them figure it out alone",
+   "Tell the manager the intern is weak",
+   "Finish the intern's work for them"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:010",
+  "skill": "communication",
+  "topic": "negotiation",
+  "difficulty": 3,
+  "title": "Unrealistic Estimate",
+  "question": "Your manager promised a client a feature in 1 week; your estimate is 3 weeks. Best approach?",
+  "explanation": "Offer a phased scope with transparent reasoning.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Share your breakdown, propose a smaller version for week 1 and the rest later",
+   "Agree and quietly cut testing",
+   "Say it is impossible and stop there",
+   "Go directly to the client to complain"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:011",
+  "skill": "communication",
+  "topic": "feedback",
+  "difficulty": 2,
+  "title": "Giving Feedback",
+  "question": "Which is the most effective feedback to a peer?",
+  "explanation": "Specific, behaviour-focused and forward-looking.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "'In yesterday's demo the error case wasn't handled; could we add a test for it?'",
+   "'Your work is sloppy.'",
+   "'Everyone thinks you are slow.'",
+   "'It's fine, whatever.'"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:012",
+  "skill": "communication",
+  "topic": "remote",
+  "difficulty": 1,
+  "title": "Remote Collaboration",
+  "question": "Working remotely across time zones, the best way to avoid blocking teammates is:",
+  "explanation": "Async documentation removes time-zone bottlenecks.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Write clear async updates and document decisions where everyone can see them",
+   "Expect replies within 5 minutes at any hour",
+   "Only use voice calls",
+   "Keep decisions in private chats"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:communication:013",
+  "skill": "communication",
+  "topic": "pressure",
+  "difficulty": 3,
+  "title": "Live Outage Call",
+  "question": "During a live outage call, five people are talking over each other. The best move is:",
+  "explanation": "Clear roles and cadence turn chaos into coordination.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Propose one incident commander, assign roles, and set update intervals",
+   "Stay silent until it ends",
+   "Start fixing random things yourself",
+   "Leave the call to focus"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:014",
+  "skill": "interview",
+  "topic": "behavioral",
+  "difficulty": 1,
+  "title": "STAR Method",
+  "question": "In the STAR method for behavioural answers, what does the 'R' stand for?",
+  "explanation": "Situation, Task, Action, Result.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Result",
+   "Reason",
+   "Requirement",
+   "Review"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:015",
+  "skill": "interview",
+  "topic": "behavioral",
+  "difficulty": 1,
+  "title": "Tell Me About Yourself",
+  "question": "What is the strongest structure for 'Tell me about yourself'?",
+  "explanation": "Present-Past-Future keeps it short and relevant.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Present (current role/studies) → Past (relevant experience) → Future (why this role)",
+   "Your full life story from childhood",
+   "Your hobbies only",
+   "Reading your resume word by word"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:016",
+  "skill": "interview",
+  "topic": "behavioral",
+  "difficulty": 2,
+  "title": "Greatest Weakness",
+  "question": "Which answer to 'What is your greatest weakness?' works best?",
+  "explanation": "Honesty + growth plan shows self-awareness.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "A real weakness plus the concrete steps you are taking to improve it",
+   "'I'm a perfectionist' with nothing else",
+   "'I have no weaknesses'",
+   "A weakness that is critical for the job, unaddressed"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:017",
+  "skill": "interview",
+  "topic": "technical",
+  "difficulty": 2,
+  "title": "Stuck on a Problem",
+  "question": "In a coding interview you don't immediately see the optimal solution. What should you do?",
+  "explanation": "Interviewers grade your process; brute force then optimise.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Explain a brute-force approach first, then optimise while thinking aloud",
+   "Stay silent until you find the perfect answer",
+   "Say you can't solve it",
+   "Start coding random code to look busy"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:018",
+  "skill": "interview",
+  "topic": "technical",
+  "difficulty": 1,
+  "title": "Clarify First",
+  "question": "Before writing code for an interview problem, the first thing you should do is:",
+  "explanation": "Clarifying prevents solving the wrong problem.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Ask clarifying questions about inputs, constraints and edge cases",
+   "Write the final code immediately",
+   "Ask for the answer",
+   "Pick a programming language you don't know"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:019",
+  "skill": "interview",
+  "topic": "technical",
+  "difficulty": 2,
+  "title": "Testing Your Code",
+  "question": "After finishing your solution in a coding interview, you should:",
+  "explanation": "Dry-running shows rigour and catches bugs.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Walk through a test case and edge cases like empty input",
+   "Declare it done immediately",
+   "Ask the interviewer to test it",
+   "Rewrite it in another language"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:020",
+  "skill": "interview",
+  "topic": "hr",
+  "difficulty": 1,
+  "title": "Why Our Company",
+  "question": "Best answer to 'Why do you want to join us?'",
+  "explanation": "Show research and alignment.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Connect specific things about the company's product/tech to your skills and goals",
+   "'Because you pay well'",
+   "'I applied everywhere'",
+   "'My friend works here'"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:021",
+  "skill": "interview",
+  "topic": "hr",
+  "difficulty": 2,
+  "title": "Salary Question",
+  "question": "A fresher is asked about expected salary early in the process. A sensible reply is:",
+  "explanation": "Stay flexible but informed.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Say you're flexible and would like to understand the role, citing a researched range if pushed",
+   "Demand double the market rate",
+   "Refuse to discuss it at all",
+   "Say any salary is fine, even below market"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:022",
+  "skill": "interview",
+  "topic": "behavioral",
+  "difficulty": 2,
+  "title": "Team Failure Story",
+  "question": "Asked 'Tell me about a time you failed', you should focus most on:",
+  "explanation": "Learning and growth are what interviewers look for.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "What you learned and changed afterwards",
+   "Who else was to blame",
+   "How the failure wasn't really a failure",
+   "Avoiding the question"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:023",
+  "skill": "interview",
+  "topic": "technical",
+  "difficulty": 3,
+  "title": "System Design Start",
+  "question": "In a system design interview, what should you cover first?",
+  "explanation": "Requirements and scale drive every design decision.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Functional and non-functional requirements plus rough scale estimates",
+   "Which database brand you like",
+   "Detailed class diagrams",
+   "Code for the API handlers"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:024",
+  "skill": "interview",
+  "topic": "hr",
+  "difficulty": 1,
+  "title": "Questions for Interviewer",
+  "question": "At the end the interviewer asks if you have questions. Best response:",
+  "explanation": "Good questions show genuine interest.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Ask a thoughtful question about the team, tech stack or growth",
+   "'No, nothing'",
+   "'When can I take leave?'",
+   "'Did I pass?'"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:interview:025",
+  "skill": "interview",
+  "topic": "technical",
+  "difficulty": 2,
+  "title": "Project Deep Dive",
+  "question": "The interviewer asks about a project on your resume. What do they most want to hear?",
+  "explanation": "Ownership and reasoning matter more than buzzwords.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Your specific contribution, technical decisions and trade-offs",
+   "A list of every library used",
+   "That the team did everything",
+   "Only the project's title"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:026",
+  "skill": "debugging",
+  "topic": "python",
+  "difficulty": 1,
+  "title": "Mutable Default",
+  "question": "def add(x, items=[]): items.append(x); return items\nCalling add(1) then add(2) returns what on the second call?",
+  "explanation": "The default list is created once and shared between calls.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "[1, 2]",
+   "[2]",
+   "[1]",
+   "Error"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:027",
+  "skill": "debugging",
+  "topic": "python",
+  "difficulty": 1,
+  "title": "Integer Division",
+  "question": "In Python 3, what does 7 // 2 evaluate to?",
+  "explanation": "// is floor division.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "3",
+   "3.5",
+   "4",
+   "2"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:028",
+  "skill": "debugging",
+  "topic": "python",
+  "difficulty": 2,
+  "title": "Late Binding",
+  "question": "fs = [lambda: i for i in range(3)]\nWhat does [f() for f in fs] return?",
+  "explanation": "Closures capture the variable i, not its value at creation.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "[2, 2, 2]",
+   "[0, 1, 2]",
+   "[0, 0, 0]",
+   "Error"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:029",
+  "skill": "debugging",
+  "topic": "javascript",
+  "difficulty": 1,
+  "title": "Loose Equality",
+  "question": "In JavaScript, what is the result of 0 == '0'?",
+  "explanation": "== performs type coercion; use === to avoid surprises.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "true",
+   "false",
+   "TypeError",
+   "undefined"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:030",
+  "skill": "debugging",
+  "topic": "javascript",
+  "difficulty": 2,
+  "title": "var in Loops",
+  "question": "for (var i = 0; i < 3; i++) setTimeout(() => console.log(i));\nWhat is printed?",
+  "explanation": "var is function-scoped; use let for a per-iteration binding.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "3 3 3",
+   "0 1 2",
+   "0 0 0",
+   "Nothing"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:031",
+  "skill": "debugging",
+  "topic": "java",
+  "difficulty": 1,
+  "title": "String Comparison",
+  "question": "In Java, why can s1 == s2 be false even when both strings contain \"abc\"?",
+  "explanation": "Use .equals() for content comparison.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "== compares references; use s1.equals(s2)",
+   "Strings are immutable",
+   "Java strings are case-sensitive",
+   "== only works for numbers"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:032",
+  "skill": "debugging",
+  "topic": "c",
+  "difficulty": 2,
+  "title": "Array Out of Bounds",
+  "question": "int a[5]; for (int i = 0; i <= 5; i++) a[i] = 0;\nWhat is the bug?",
+  "explanation": "Valid indices are 0..4; use i < 5.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Writes a[5], one past the end (undefined behaviour)",
+   "a is not initialised",
+   "i should start at 1",
+   "Nothing is wrong"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:033",
+  "skill": "debugging",
+  "topic": "general",
+  "difficulty": 1,
+  "title": "Infinite Loop",
+  "question": "i = 0\nwhile i < 10:\n    print(i)\nWhy does this never stop?",
+  "explanation": "Add i += 1 inside the loop.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "i is never incremented",
+   "print is too slow",
+   "10 is too large",
+   "while needs a break"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:034",
+  "skill": "debugging",
+  "topic": "general",
+  "difficulty": 2,
+  "title": "Floating Point",
+  "question": "Why does 0.1 + 0.2 == 0.3 return False in most languages?",
+  "explanation": "Compare floats with a tolerance (e.g. math.isclose).",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Binary floating point can't represent 0.1 exactly",
+   "The + operator is buggy",
+   "Python rounds wrongly",
+   "0.3 is an integer"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:035",
+  "skill": "debugging",
+  "topic": "sql",
+  "difficulty": 2,
+  "title": "NULL Comparison",
+  "question": "SELECT * FROM users WHERE phone = NULL returns no rows even though some phones are NULL. Fix?",
+  "explanation": "NULL is never equal to anything; use IS NULL.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Use WHERE phone IS NULL",
+   "Use WHERE phone == NULL",
+   "Use WHERE phone = 'NULL'",
+   "Use WHERE NULL(phone)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:036",
+  "skill": "debugging",
+  "topic": "python",
+  "difficulty": 2,
+  "title": "Modifying While Iterating",
+  "question": "Removing items from a Python list while looping over it with for x in lst: lst.remove(x) causes:",
+  "explanation": "Iterate over a copy or build a new list.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Skipped elements",
+   "A faster loop",
+   "A SyntaxError",
+   "A sorted list"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:debugging:037",
+  "skill": "debugging",
+  "topic": "general",
+  "difficulty": 3,
+  "title": "Race Condition",
+  "question": "Two threads run count += 1 a million times each, and the final count is less than 2,000,000. Why?",
+  "explanation": "Unsynchronised shared state causes lost updates.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "The read-modify-write is not atomic; use a lock or atomic counter",
+   "Threads run too fast",
+   "Integer overflow",
+   "The CPU skips instructions"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:038",
+  "skill": "problem_solving",
+  "topic": "systems",
+  "difficulty": 1,
+  "title": "Caching",
+  "question": "A page queries the same product details thousands of times per minute. Best first optimisation?",
+  "explanation": "Cache hot, rarely-changing data.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Add a cache (e.g. Redis) for the product details",
+   "Buy a bigger monitor",
+   "Rewrite the app in another language",
+   "Remove the product page"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:039",
+  "skill": "problem_solving",
+  "topic": "systems",
+  "difficulty": 2,
+  "title": "Scaling Reads",
+  "question": "Your database is overloaded by read queries while writes are low. Which helps most?",
+  "explanation": "Replicas spread read load.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Add read replicas",
+   "Add more write locks",
+   "Delete indexes",
+   "Increase the request timeout"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:040",
+  "skill": "problem_solving",
+  "topic": "systems",
+  "difficulty": 2,
+  "title": "Rate Limiting",
+  "question": "One client is flooding your API and slowing it for everyone. Best protection?",
+  "explanation": "Rate limits protect shared capacity.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Per-client rate limiting",
+   "Shutting down the API",
+   "Increasing the log level",
+   "Adding more API endpoints"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:041",
+  "skill": "problem_solving",
+  "topic": "debugging-approach",
+  "difficulty": 1,
+  "title": "Production Bug Approach",
+  "question": "A bug appears only in production. What should you do first?",
+  "explanation": "Gather evidence, then reproduce.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Check logs/metrics and try to reproduce it with the same inputs",
+   "Rewrite the module",
+   "Roll a die to pick a file to change",
+   "Wait for it to go away"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:042",
+  "skill": "problem_solving",
+  "topic": "logic",
+  "difficulty": 2,
+  "title": "Bisecting a Regression",
+  "question": "A bug appeared somewhere in the last 64 commits. Using binary search (git bisect), at most how many tests are needed?",
+  "explanation": "log2(64) = 6.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "6",
+   "32",
+   "64",
+   "8"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:043",
+  "skill": "problem_solving",
+  "topic": "logic",
+  "difficulty": 2,
+  "title": "Two Jugs",
+  "question": "You have a 3L and a 5L jug and unlimited water. Can you measure exactly 4L?",
+  "explanation": "Fill 5, pour into 3 (2 left), empty 3, pour 2 in, fill 5, top up 3 → 4L.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Yes",
+   "No, 4 isn't a multiple of 3",
+   "No, you need a 1L jug",
+   "Only with a 4L jug"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:044",
+  "skill": "problem_solving",
+  "topic": "design",
+  "difficulty": 2,
+  "title": "Message Queue",
+  "question": "Image uploads must be resized, but resizing is slow and blocks the web request. Best design?",
+  "explanation": "Queues decouple slow work from requests.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Put a job on a message queue and process it with background workers",
+   "Make users wait longer",
+   "Resize on the client only",
+   "Skip resizing"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:045",
+  "skill": "problem_solving",
+  "topic": "design",
+  "difficulty": 3,
+  "title": "Single Point of Failure",
+  "question": "Your app runs on one server and goes down whenever that server restarts. The fix is:",
+  "explanation": "Redundancy removes single points of failure.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Run multiple instances behind a load balancer",
+   "Restart the server less often",
+   "Use a bigger server",
+   "Add more logging"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:046",
+  "skill": "problem_solving",
+  "topic": "estimation",
+  "difficulty": 2,
+  "title": "Estimation",
+  "question": "1 million users each upload 2 photos/day at 500 KB. Daily storage needed is about:",
+  "explanation": "1M × 2 × 0.5 MB = 1,000,000 MB ≈ 1 TB.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "1 TB",
+   "100 GB",
+   "10 TB",
+   "1 GB"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:047",
+  "skill": "problem_solving",
+  "topic": "logic",
+  "difficulty": 1,
+  "title": "Prioritisation",
+  "question": "You have 5 bugs: one crashes checkout, four are cosmetic. Which do you fix first?",
+  "explanation": "Prioritise by user and business impact.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "The checkout crash",
+   "The easiest cosmetic one",
+   "All cosmetic ones first",
+   "Whichever was reported first"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:048",
+  "skill": "problem_solving",
+  "topic": "design",
+  "difficulty": 2,
+  "title": "Idempotency",
+  "question": "Payment requests are sometimes retried and customers get charged twice. Best fix?",
+  "explanation": "Idempotency makes retries safe.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Use an idempotency key so repeated requests are processed once",
+   "Disable retries everywhere",
+   "Refund manually every time",
+   "Charge half each time"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:049",
+  "skill": "problem_solving",
+  "topic": "logic",
+  "difficulty": 3,
+  "title": "Find the Heavy Ball",
+  "question": "8 identical-looking balls, one is heavier. Minimum weighings on a balance scale to find it?",
+  "explanation": "Split 3-3-2: one weighing narrows to 3 or 2, a second finds it.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:problem_solving:050",
+  "skill": "problem_solving",
+  "topic": "systems",
+  "difficulty": 1,
+  "title": "CDN",
+  "question": "Users far from your server see slow image loading. What helps most?",
+  "explanation": "CDNs cut network latency.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "A CDN that serves images from nearby edge locations",
+   "A faster database",
+   "Larger images",
+   "More CPU on the server"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:051",
+  "skill": "complexity",
+  "topic": "big_o",
+  "difficulty": 1,
+  "title": "Nested Loops",
+  "question": "for i in range(n):\n  for j in range(n): ...\nTime complexity?",
+  "explanation": "n iterations × n iterations.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(n²)",
+   "O(n)",
+   "O(log n)",
+   "O(2n)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:052",
+  "skill": "complexity",
+  "topic": "big_o",
+  "difficulty": 1,
+  "title": "Halving Loop",
+  "question": "while n > 1: n = n // 2\nTime complexity?",
+  "explanation": "n halves each step.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(log n)",
+   "O(n)",
+   "O(n²)",
+   "O(1)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:053",
+  "skill": "complexity",
+  "topic": "big_o",
+  "difficulty": 2,
+  "title": "Merge Sort",
+  "question": "Worst-case time complexity of merge sort?",
+  "explanation": "log n levels × O(n) merge work.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(n log n)",
+   "O(n²)",
+   "O(n)",
+   "O(log n)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:054",
+  "skill": "complexity",
+  "topic": "big_o",
+  "difficulty": 2,
+  "title": "Quick Sort Worst Case",
+  "question": "When does quicksort degrade to O(n²)?",
+  "explanation": "Unbalanced partitions → n levels.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "When the pivot is always the smallest or largest element",
+   "When the array is random",
+   "When n is even",
+   "Never"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:055",
+  "skill": "complexity",
+  "topic": "space",
+  "difficulty": 2,
+  "title": "Recursion Space",
+  "question": "Space complexity of a recursive factorial(n) (excluding output)?",
+  "explanation": "n stack frames.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(n)",
+   "O(1)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:056",
+  "skill": "complexity",
+  "topic": "big_o",
+  "difficulty": 2,
+  "title": "Fibonacci Recursion",
+  "question": "Time complexity of naive recursive fib(n) = fib(n-1) + fib(n-2)?",
+  "explanation": "Each call branches into two.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(2ⁿ)",
+   "O(n)",
+   "O(n²)",
+   "O(log n)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:057",
+  "skill": "complexity",
+  "topic": "big_o",
+  "difficulty": 2,
+  "title": "Memoised Fibonacci",
+  "question": "Time complexity of Fibonacci with memoisation?",
+  "explanation": "Each subproblem is solved once.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(n)",
+   "O(2ⁿ)",
+   "O(n log n)",
+   "O(1)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:058",
+  "skill": "complexity",
+  "topic": "data_structures",
+  "difficulty": 1,
+  "title": "Heap Push",
+  "question": "Time to insert into a binary heap of n elements?",
+  "explanation": "Sift up along the tree height.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(log n)",
+   "O(1)",
+   "O(n)",
+   "O(n log n)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:059",
+  "skill": "complexity",
+  "topic": "data_structures",
+  "difficulty": 2,
+  "title": "BST Worst Case",
+  "question": "Search time in an unbalanced BST built from sorted input?",
+  "explanation": "It degenerates into a linked list.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(n)",
+   "O(log n)",
+   "O(1)",
+   "O(n log n)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:060",
+  "skill": "complexity",
+  "topic": "data_structures",
+  "difficulty": 1,
+  "title": "Linked List Access",
+  "question": "Time to access the k-th element of a singly linked list?",
+  "explanation": "You must walk k nodes.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(k)",
+   "O(1)",
+   "O(log k)",
+   "O(k²)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:061",
+  "skill": "complexity",
+  "topic": "graphs",
+  "difficulty": 2,
+  "title": "BFS Complexity",
+  "question": "Time complexity of BFS on a graph with V vertices and E edges (adjacency list)?",
+  "explanation": "Each vertex and edge is visited once.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(V + E)",
+   "O(V × E)",
+   "O(V²)",
+   "O(E log V)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:062",
+  "skill": "complexity",
+  "topic": "graphs",
+  "difficulty": 3,
+  "title": "Dijkstra with Heap",
+  "question": "Time complexity of Dijkstra's algorithm using a binary heap?",
+  "explanation": "Each edge relaxation may cost a heap operation.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O((V + E) log V)",
+   "O(V + E)",
+   "O(V³)",
+   "O(E²)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:063",
+  "skill": "complexity",
+  "topic": "big_o",
+  "difficulty": 3,
+  "title": "Sum of Halves",
+  "question": "for (i = n; i > 0; i /= 2) for (j = 0; j < i; j++) ...\nTotal time?",
+  "explanation": "n + n/2 + n/4 + ... ≈ 2n.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "O(n)",
+   "O(n log n)",
+   "O(n²)",
+   "O(log n)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:complexity:064",
+  "skill": "complexity",
+  "topic": "sorting",
+  "difficulty": 1,
+  "title": "Binary Search Requirement",
+  "question": "Binary search needs the input to be:",
+  "explanation": "Ordering lets you discard half each step.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Sorted",
+   "Unique",
+   "Of even length",
+   "Stored in a linked list"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:065",
+  "skill": "cs_fundamentals",
+  "topic": "os",
+  "difficulty": 1,
+  "title": "Process vs Thread",
+  "question": "Which statement about threads is true?",
+  "explanation": "Threads share address space; processes don't.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Threads of a process share its memory",
+   "Each thread has its own separate heap",
+   "Threads can't run in parallel",
+   "A process can have only one thread"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:066",
+  "skill": "cs_fundamentals",
+  "topic": "os",
+  "difficulty": 2,
+  "title": "Deadlock Conditions",
+  "question": "Which is NOT one of the four Coffman conditions for deadlock?",
+  "explanation": "The condition is NO preemption.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Preemption",
+   "Mutual exclusion",
+   "Hold and wait",
+   "Circular wait"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:067",
+  "skill": "cs_fundamentals",
+  "topic": "networks",
+  "difficulty": 1,
+  "title": "TCP vs UDP",
+  "question": "Which protocol guarantees ordered, reliable delivery?",
+  "explanation": "TCP has acknowledgements and retransmission.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "TCP",
+   "UDP",
+   "IP",
+   "ICMP"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:068",
+  "skill": "cs_fundamentals",
+  "topic": "networks",
+  "difficulty": 1,
+  "title": "HTTP Status",
+  "question": "HTTP status 404 means:",
+  "explanation": "4xx = client error; 404 = resource not found.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Not Found",
+   "Server Error",
+   "Unauthorized",
+   "Moved Permanently"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:069",
+  "skill": "cs_fundamentals",
+  "topic": "networks",
+  "difficulty": 2,
+  "title": "DNS",
+  "question": "What does DNS do?",
+  "explanation": "DNS is the internet's phone book.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Translates domain names into IP addresses",
+   "Encrypts web traffic",
+   "Assigns MAC addresses",
+   "Routes packets between routers"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:070",
+  "skill": "cs_fundamentals",
+  "topic": "dbms",
+  "difficulty": 2,
+  "title": "Normalization",
+  "question": "A table is in 2NF when it is in 1NF and:",
+  "explanation": "Transitive dependencies are removed in 3NF.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Has no partial dependency on part of a composite key",
+   "Has no transitive dependency",
+   "Has only one column",
+   "Has no NULL values"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:071",
+  "skill": "cs_fundamentals",
+  "topic": "oop",
+  "difficulty": 1,
+  "title": "Polymorphism",
+  "question": "Method overriding in a subclass is an example of:",
+  "explanation": "The call is resolved at runtime by the object's type.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Runtime polymorphism",
+   "Encapsulation",
+   "Compile-time polymorphism",
+   "Abstraction only"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:072",
+  "skill": "cs_fundamentals",
+  "topic": "oop",
+  "difficulty": 1,
+  "title": "Encapsulation",
+  "question": "Making fields private and exposing getters/setters is called:",
+  "explanation": "Hiding internal state behind an interface.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Encapsulation",
+   "Inheritance",
+   "Polymorphism",
+   "Overloading"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:073",
+  "skill": "cs_fundamentals",
+  "topic": "os",
+  "difficulty": 2,
+  "title": "Virtual Memory",
+  "question": "What is the main purpose of virtual memory?",
+  "explanation": "Paging maps virtual addresses to physical frames or disk.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Give each process its own address space, larger than physical RAM",
+   "Speed up the CPU clock",
+   "Store files permanently",
+   "Replace the cache"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:074",
+  "skill": "cs_fundamentals",
+  "topic": "networks",
+  "difficulty": 2,
+  "title": "OSI Layers",
+  "question": "At which OSI layer do routers mainly operate?",
+  "explanation": "Routers forward by IP address.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Network (Layer 3)",
+   "Data Link (Layer 2)",
+   "Transport (Layer 4)",
+   "Application (Layer 7)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:075",
+  "skill": "cs_fundamentals",
+  "topic": "security",
+  "difficulty": 2,
+  "title": "Hashing Passwords",
+  "question": "What is the right way to store user passwords?",
+  "explanation": "Salted slow hashes resist brute force.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "A slow salted hash like bcrypt or Argon2",
+   "Plain text",
+   "Base64 encoding",
+   "MD5 without salt"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:076",
+  "skill": "cs_fundamentals",
+  "topic": "security",
+  "difficulty": 2,
+  "title": "SQL Injection",
+  "question": "Best defence against SQL injection?",
+  "explanation": "Parameters keep data separate from SQL code.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Parameterised queries",
+   "Hiding the database URL",
+   "Using longer table names",
+   "Client-side validation only"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:077",
+  "skill": "cs_fundamentals",
+  "topic": "git",
+  "difficulty": 1,
+  "title": "Git Merge vs Rebase",
+  "question": "What does git rebase do?",
+  "explanation": "Rebase rewrites history onto a new base.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Replays your commits on top of another branch",
+   "Deletes a branch",
+   "Creates a merge commit",
+   "Pushes to remote"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "core:cs_fundamentals:078",
+  "skill": "cs_fundamentals",
+  "topic": "os",
+  "difficulty": 3,
+  "title": "Scheduling",
+  "question": "Which CPU scheduling algorithm can cause starvation of long jobs?",
+  "explanation": "Short jobs keep jumping ahead of long ones.",
+  "source": "seed",
+  "kind": "mcq",
+  "options": [
+   "Shortest Job First",
+   "Round Robin",
+   "First Come First Served",
+   "Fair-share with ageing"
+  ],
+  "answer": 0
+ }
+]
