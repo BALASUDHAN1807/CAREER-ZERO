@@ -72,12 +72,13 @@ class TextInput:
         self.t = 0.0
 
     def handle(self, event):
-        if event.type == pygame.KEYDOWN:
-            if event.key == pygame.K_BACKSPACE:
-                self.value = self.value[:-1]
-            elif event.unicode and event.unicode.isprintable() and len(self.value) < self.max_len \
-                    and event.key not in (pygame.K_RETURN, pygame.K_KP_ENTER, pygame.K_ESCAPE, pygame.K_TAB):
-                self.value += event.unicode.upper()
+        # Letters come from TEXTINPUT (sent on desktop and in the browser); KEYDOWN only handles editing keys.
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_BACKSPACE:
+            self.value = self.value[:-1]
+        elif event.type == pygame.TEXTINPUT:
+            for ch in event.text:
+                if ch.isprintable() and len(self.value) < self.max_len:
+                    self.value += ch.upper()
 
     def update(self, dt):
         self.t += dt
